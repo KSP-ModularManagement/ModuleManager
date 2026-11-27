@@ -2,6 +2,15 @@
 *Lasciate ogne speranza, voi ch'intrate*
 - - -
 
+* 2026-1127: 4.3.0 (Sarbian) for KSP 1.8.0
+	+ What's Changed
+		- Patcher optimizations by @sparr in https://github.com/sarbian/ModuleManager/pull/194
+		- Build on Ubuntu 24.04, without apt-key by @sarbian in https://github.com/sarbian/ModuleManager/pull/196
+		- Match tags and uppercase mod names independent of culture by @sparr in https://github.com/sarbian/ModuleManager/pull/193
+		- Patch faster on top of the patcher optimizations by @sarbian in https://github.com/sarbian/ModuleManager/pull/195
+	+ New Contributors
+			- sparr made their first contribution in https://github.com/sarbian/ModuleManager/pull/194
+		- Full Changelog: https://github.com/sarbian/ModuleManager/compare/v4.2.3...v4.3.0
 * 2026-0329: 4.2.3.7 (Lisias) for KSP >= 1.2.2
 	+ Some pretty lame mistake I let pass through when reporting errors.
 		- Yet another one of my not that bright moments...
