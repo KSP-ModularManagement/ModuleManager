@@ -28,9 +28,19 @@
 * 2023-0716: 4.2.3.1 (Lisias) for KSP >= 1.2
 	+ Bumps versioning, catching up with upstream and formalising the fixes already implemented - some for ages... :)
 	+ Removes yet some more deprecated calls from `KSPe`.
-* 2023-0703: 4.2.3.0 (Sarbian) for KSP >= 1.9
-	+ Fix the dll hashing when the dll is already opened. by @linuxgurugamer
-	+ Fix for MM loading the wrong physics file when when when using the faulty PDLauncher workaround
+* 2026-0922: 4.2.3 (Sarbian) for KSP 1.8.0
+	+ What's Changed
+		- Fix :LAST by @blowfishpro in https://github.com/sarbian/ModuleManager/pull/160
+		- Fix early physics by @blowfishpro in https://github.com/sarbian/ModuleManager/pull/169
+		- Fix off-by-one string indexing in constraint checking by @al2me6 in https://github.com/sarbian/ModuleManager/pull/171
+		- Support patching Localization tokens. by @NathanKell in https://github.com/sarbian/ModuleManager/pull/175
+		- Added , FileShare.ReadWrite to the File.Open, to allow MM to read files by @linuxgurugamer in https://github.com/sarbian/ModuleManager/pull/180
+		- Fix invalid modded physics cfg path being fed to KSP when using the faulty PDLauncher workaround by @siimav in https://github.com/sarbian/ModuleManager/pull/181
+	+ New Contributors
+			- al2me6 made their first contribution in https://github.com/sarbian/ModuleManager/pull/171
+			- linuxgurugamer made their first contribution in https://github.com/sarbian/ModuleManager/pull/180
+			- siimav made their first contribution in https://github.com/sarbian/ModuleManager/pull/181
+		- Full Changelog: https://github.com/sarbian/ModuleManager/compare/v4.1.3...v4.2.3
 * 2023-0521: 4.2.2.6 (Lisias) for KSP >= 1.2
 	+ (Hopefully) mitigates a pretty weird problem happening on some new Intel CPU's with asymmetric cores (and on a less extent, faster Intel and probably AMD with symmetric ones).
 		- Initially discovered by [LinuxGuruGamer](https://github.com/sarbian/ModuleManager/pull/180), then (pretty badly) misdiagnosed by me until I got in my senses and did some testings.
